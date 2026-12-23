@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fairfaxshine.github.io/car-seat-cleaning-guide/sitemap.xml
